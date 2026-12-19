@@ -1,0 +1,20 @@
+
+# Compiled Java files
+*.class
+
+# Java build output directories
+out/
+bin/
+target/
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Runtime task data
+data/tasks.txt
+
