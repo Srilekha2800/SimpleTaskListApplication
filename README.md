@@ -128,4 +128,4 @@ Included screenshots demonstrating the menu, task creation, task listing, task c
 
 ## 10. Project Status
 
-Core application implementation, final testing and documentation were completed before submission.
+Core application implementation, final testing and documentation were completed.
